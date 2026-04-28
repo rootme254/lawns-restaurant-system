@@ -1,0 +1,22 @@
+# Dependencies
+vendor/
+node_modules/
+frontend/node_modules/
+composer.phar
+composer-setup.php
+
+# Build output
+dist/
+frontend/dist/
+
+# XAMPP specific
+*.log
+*.pid
+
+# Environment / sensitive
+.env
+config.local.php
+
+# Windows
+Thumbs.db
+Desktop.ini
